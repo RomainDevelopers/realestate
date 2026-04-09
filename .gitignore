@@ -33,4 +33,4 @@ build/
 .vscode/
 
 ### Local secrets ###
-.secrets.properties.posgreSQL
+.secrets.properties
